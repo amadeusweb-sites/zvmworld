@@ -10,12 +10,10 @@ year	2000
 safeName	zvmworld
 sections	writing: books, coaching: wellbeing+wisdom, more: initiatives+whois
 sections_todo	writing: +thoughts+travels, coaching: +wealth
-local-url	http://localhost/organizations/zvmworld/
-live-url	https://organizations.amadeusweb.world/zvmworld/
-cloneAt	people
+local-url	http://localhost/networks/zvmworld/
+live-url	https://networks.joyfulearth.org/zvmworld/
 
 |~~~	listings
 tags	humanist, life coach
 categorized-as	Person
 joined	Jan 2019
-network	dawn-only
