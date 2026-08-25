@@ -8,12 +8,7 @@ year	2000
 
 |~~~	sys
 safeName	zvmworld
-sections	writing: books, coaching: wellbeing+wisdom, more: initiatives+whois
+sections	coaching: books+events+wellbeing+wisdom, more: initiatives+whois
 sections_todo	writing: +thoughts+travels, coaching: +wealth
 local-url	http://localhost/networks/zvmworld/
-live-url	https://networks.joyfulearth.org/zvmworld/
-
-|~~~	listings
-tags	humanist, life coach
-categorized-as	Person
-joined	Jan 2019
+live-url	https://zvmworld.joyfulearth.org/

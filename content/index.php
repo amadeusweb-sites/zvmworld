@@ -52,7 +52,7 @@ foreach ($items as $slug)
 	$op[] = replaceItems('ARTICLE-3COL-HAUTO-BOX
 <h2 class="h4 m-0 mb-1"><a href="%url%%slug%/">%title%</a></h2>
 
-<div class="text-center"><a href="%url%%slug%/"><img src="%cdn%programs/saify-%slug%.jpg" class="img-fluid img-max-800" /></a></div>
+<div class="text-center"><a href="%url%%slug%/"><img src="%site-base%assets/cdn/programs/saify-%slug%.jpg" class="img-fluid img-max-800" /></a></div>
 
 ARTICLE-CLOSE
 
