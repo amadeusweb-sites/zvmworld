@@ -1,14 +1,16 @@
 #key	value
-name	Saify Saraiya
+name	ZVM World
 byline	Networking OccuPASSION Worldwide
-iconName	ZVM World by Saify
+iconName	ZVM World
+
+description	A Network built around Zero Violation of Mind, Absolute Wellbeing Wisdom and Quranic Teaching. A Place for AWE Authors to Publish as Well.
+notes	Also Home of the Favour Bank, A Member Driven, Structure Helping Network based on 2016 "Triad of Helping."
 footer-message	Absolute Wellbeing Evolution for Zero Violation of Mind!
 siteMenuName	ZVM & AWE
 year	2000
 
 |~~~	sys
 safeName	zvmworld
-sections	coaching: books+events+wellbeing+wisdom, more: initiatives+whois
-sections_todo	writing: +thoughts+travels, coaching: +wealth
-local-url	http://localhost/networks/zvmworld/
-live-url	https://zvmworld.joyfulearth.org/
+sections	coaching: books+events+wellbeing+wisdom, more: friends+places+thoughts+initiatives+whois
+local-url	http://localhost/dawn/care/healers/saify/
+live-url	https://saify.amadeusweb.in/

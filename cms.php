@@ -4,12 +4,12 @@ variables([
 	'link-to-sub-node-home' => true,
 	'phone' => '+91-9884087860',
 	'whatsapp' => '919884087860',
-	'email' => 'zvmworld@gmail.com',
-	'social-separator' => 'newline', //-with-hr
+	'email' => 'saify-saraiya@gmail.com',
 	socialBuilder::variableName => socialBuilder::create()
 		->addLinkedIn('in/saify-saraiya', 'Saify Saraiya')
 		->addHR()
-		->getItems(main::defaultSocial()),
+		->append(socialBuilder::default())
+		->getItems(),
 ]);
 
 function after_file() {
